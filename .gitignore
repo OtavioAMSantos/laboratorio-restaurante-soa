@@ -1,0 +1,27 @@
+# Saídas do Maven
+target/
+.m2/
+*.class
+*.war
+*.jar
+# O wrapper do Maven pode trazer um jar próprio; ele deve ser versionado.
+!.mvn/wrapper/*.jar
+!**/.mvn/wrapper/*.jar
+
+# IDEs
+.idea/
+.vscode/
+.settings/
+.project
+.classpath
+
+# Logs e configuração local (senhas ficam fora do repositório)
+*.log
+.env
+
+# ZIP baixado do Spring Initializr
+rest.zip
+
+# Material de referência do tutorial (livros em PDF e clone do repositório original)
+*.pdf
+ref-projeto-aula-soa/
